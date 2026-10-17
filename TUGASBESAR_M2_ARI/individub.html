@@ -1,0 +1,180 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="individub.css">
+</head>
+<body>
+
+    <header>
+        <h1>Sistem Informasi Inventaris Gudang</h1>
+    </header>
+
+    <nav>
+        <a href="#beranda">Beranda</a>
+        <a href="#tambah">Tambah Supplier</a>
+        <a href="#daftar">Daftar Supplier</a>
+    </nav>
+
+    <div class="container" id="beranda">
+
+        <div class="judul">
+            <h2>Manajemen Vendor / Supplier</h2>
+            <p>
+                Halaman ini digunakan untuk mengelola data supplier,
+                mulai dari profil perusahaan, alamat kantor,
+                legalitas perusahaan, hingga kontak PIC vendor.
+            </p>
+        </div>
+
+        <section id="tambah">
+
+            <h2>Tambah Data Supplier</h2>
+
+            <form>
+
+                <h3>A. Profil Perusahaan</h3>
+
+                <label>Kode Supplier</label>
+                <input type="text"
+                       placeholder="Contoh: SPL001"
+                       required>
+
+                <label>Nama Perusahaan</label>
+                <input type="text"
+                       placeholder="Masukkan nama perusahaan"
+                       required>
+
+                <label>Alamat Kantor</label>
+                <textarea rows="3"
+                          placeholder="Masukkan alamat lengkap"
+                          required></textarea>
+
+                <label>Kota</label>
+                <input type="text"
+                       placeholder="Masukkan kota">
+
+                <label>Nomor Telepon Perusahaan</label>
+                <input type="tel"
+                       placeholder="Contoh: 021123456">
+
+                <label>Email Perusahaan</label>
+                <input type="email"
+                       placeholder="supplier@email.com">
+
+                <h3>B. Legalitas Perusahaan</h3>
+
+                <label>Nomor Induk Berusaha (NIB)</label>
+                <input type="text"
+                       placeholder="Masukkan nomor NIB">
+
+                <label>Nomor NPWP</label>
+                <input type="text"
+                       placeholder="Masukkan nomor NPWP">
+
+                <h3>C. Kontak PIC Vendor</h3>
+
+                <label>Nama PIC</label>
+                <input type="text"
+                       placeholder="Masukkan nama PIC"
+                       required>
+
+                <label>Jabatan PIC</label>
+                <input type="text"
+                       placeholder="Contoh: Sales Manager">
+
+                <label>Nomor HP PIC</label>
+                <input type="tel"
+                       placeholder="08xxxxxxxxxx"
+                       required>
+
+                <label>Email PIC</label>
+                <input type="email"
+                       placeholder="pic@email.com">
+
+                <div class="tombol">
+                    <button type="button" class="simpan">
+                        Simpan Data
+                    </button>
+
+                    <button type="reset" class="reset">
+                        Reset
+                    </button>
+                </div>
+
+            </form>
+        </section>
+
+        <section id="daftar">
+
+            <h2>Daftar Vendor / Supplier</h2>
+
+            <div class="tabel">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Kode</th>
+                            <th>Nama Supplier</th>
+                            <th>Alamat</th>
+                            <th>NIB</th>
+                            <th>NPWP</th>
+                            <th>Nama PIC</th>
+                            <th>Kontak PIC</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>SPL001</td>
+                            <td>PT Maju Bersama</td>
+                            <td>Jakarta</td>
+                            <td>123456789</td>
+                            <td>01.234.567.8-001.000</td>
+                            <td>Budi Santoso</td>
+                            <td>081234567890</td>
+                        </tr>
+
+                        <tr>
+                            <td>2</td>
+                            <td>SPL002</td>
+                            <td>CV Sumber Makmur</td>
+                            <td>Bandung</td>
+                            <td>987654321</td>
+                            <td>02.345.678.9-002.000</td>
+                            <td>Andi Wijaya</td>
+                            <td>082345678901</td>
+                        </tr>
+
+                        <tr>
+                            <td>3</td>
+                            <td>SPL003</td>
+                            <td>PT Cahaya Logistik</td>
+                            <td>Surabaya</td>
+                            <td>456789123</td>
+                            <td>03.456.789.0-003.000</td>
+                            <td>Siti Aminah</td>
+                            <td>085678901234</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <p class="keterangan">
+                *Data supplier di atas merupakan contoh data.
+            </p>
+
+        </section>
+
+    </div>
+
+    <footer>
+        <p>&copy; 2026 Ari Wijayanto</p>
+        <p>Modul Individu B - Vendor / Supplier</p>
+    </footer>
+
+</body>
+</html>
