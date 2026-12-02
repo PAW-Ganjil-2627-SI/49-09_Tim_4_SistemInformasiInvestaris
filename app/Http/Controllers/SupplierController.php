@@ -9,7 +9,7 @@ use Illuminate\Database\QueryException;
 
 class SupplierController extends Controller
 {
-    public function index()
+    public function index(Request $request)
     {
         $suppliers = Supplier::orderBy('id', 'desc')->get();
 
