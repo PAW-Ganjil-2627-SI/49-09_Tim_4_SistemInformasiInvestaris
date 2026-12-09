@@ -18,7 +18,7 @@ class AuthController extends Controller
 
         if (Auth::attempt($identitas)) {
             $request->session()->regenerate();
-            return redirect()->intended(route('inventory.index'));
+            return redirect()->intended(route('home.home'));
         }
 
         return back()->withErrors([

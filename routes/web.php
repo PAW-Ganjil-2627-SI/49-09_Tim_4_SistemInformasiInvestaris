@@ -16,6 +16,10 @@ Route::post('/logout', [AuthController::class, 'logout'])
     ->name('logout');
 
 Route::middleware('auth', 'role:admin,user')->group(function(){
+    Route::get('/home',function(){
+        return view('home.home');
+    })->name('home.home');
+
     Route::get('/', [DaftarBarangController::class, 'index'])->name('inventory.index');
 });
 
