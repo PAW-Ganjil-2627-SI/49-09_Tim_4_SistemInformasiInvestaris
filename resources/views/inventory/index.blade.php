@@ -10,14 +10,14 @@
     <body class="d-flex flex-column gap-12">
         <header>
             <nav class="navbar border border-bottom-2 border-top-0 border-start-0 border-end-0 fg-2">
-                <div class="container-fluid d-flex gap-3 justify-content-start">
+                <div class="container-fluid d-flex gap-3 justify-content-between">
                     <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
                         <span class="navbar-toggler-icon" aria-hidden="true"></span>
                     </button>
                     <a class="navbar-brand" href="#">Inventory Master Data</a>
                     <div class="d-flex justify-content-between align-items-center gap-3">
                         <span>
-                            Logged in as: <strong>{{ auth()->user()->name }}
+                            Logged in as: <strong>{{ auth()->user()->name }}</strong>
                         </span>
                         <form method="POST" action="{{ route('logout') }}">
                             @csrf
