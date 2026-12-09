@@ -14,7 +14,7 @@
                     <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarTogglerDemo03" aria-controls="navbarTogglerDemo03" aria-expanded="false" aria-label="Toggle navigation">
                         <span class="navbar-toggler-icon" aria-hidden="true"></span>
                     </button>
-                    <a class="navbar-brand" href="#">Inventory Master Data</a>
+                    <a class="navbar-brand" href="{{route('home.home')}}">Inventory Master Data</a>
                     <div class="d-flex justify-content-between align-items-center gap-3">
                         <span>
                             Logged in as: <strong>{{ auth()->user()->name }}</strong>
@@ -40,7 +40,6 @@
                             </form>
                         </div>
                     </dialog>
-
                 </div>
             </nav>
         </header>
