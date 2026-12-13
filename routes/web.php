@@ -42,3 +42,7 @@ Route::middleware('auth','role:admin')->group(function(){
     ->only(['create', 'store', 'edit', 'update', 'destroy'])
     ->middleware('log.armada');
 });
+
+Route::get('/api/daftar_barang', function(){
+    return \App\Models\DaftarBarang::all();
+});
