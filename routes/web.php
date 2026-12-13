@@ -22,3 +22,8 @@ Route::middleware('auth')->group(function () {
 
     Route::resource('supplier', SupplierController::class);
 });
+Route::get('/api/suppliers', function () {
+    return \App\Models\Supplier::query()
+        ->select('id', 'kode', 'nama', 'kota')
+        ->get();
+});

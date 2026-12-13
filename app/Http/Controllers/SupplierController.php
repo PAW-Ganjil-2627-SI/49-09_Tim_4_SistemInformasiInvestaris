@@ -5,11 +5,10 @@ namespace App\Http\Controllers;
 use App\Models\Supplier;
 use Illuminate\Http\Request;
 use Illuminate\Validation\Rule;
-use Illuminate\Database\QueryException;
 
 class SupplierController extends Controller
 {
-    public function index(Request $request)
+    public function index()
     {
         $suppliers = Supplier::orderBy('id', 'desc')->get();
 
