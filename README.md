@@ -56,3 +56,36 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+<<<<<<< HEAD
+=======
+
+## Login dan Autentikasi
+
+Project ini sudah dilengkapi autentikasi berbasis session Laravel:
+
+- `GET /login` dan `POST /login` untuk login.
+- `GET /register` dan `POST /register` untuk membuat akun.
+- `POST /logout` untuk logout.
+- Seluruh route Supplier dilindungi middleware `auth`.
+- Password disimpan menggunakan hashing Laravel dan percobaan login dibatasi.
+
+### Menjalankan aplikasi
+
+1. Salin `.env.example` menjadi `.env`.
+2. Pastikan konfigurasi MySQL pada `.env` sesuai dengan lingkungan lokal (`DB_DATABASE`, `DB_USERNAME`, dan `DB_PASSWORD`). Konfigurasi contoh menggunakan database `inventaris_gudang`.
+3. Jalankan perintah berikut:
+
+```bash
+composer install
+php artisan key:generate
+php artisan migrate
+php artisan serve
+```
+
+4. Buka `http://127.0.0.1:8000/register` untuk membuat akun pertama.
+5. Setelah registrasi, pengguna otomatis login dan diarahkan ke halaman Data Supplier.
+
+Catatan: project awal tidak menyertakan migration untuk tabel `supplier`. Pastikan tabel tersebut sudah tersedia pada database `inventaris_gudang` agar fitur CRUD Supplier tetap berjalan.
+
+Tidak ada akun bawaan dengan password tetap. Untuk aplikasi produksi yang hanya boleh digunakan oleh pegawai tertentu, nonaktifkan route registrasi publik setelah akun awal dibuat atau batasi proses pembuatan akun melalui administrator.
+>>>>>>> ari

@@ -5,7 +5,7 @@ use App\Http\Controllers\DaftarBarangController;
 use App\Http\Controllers\AuthController;
 use App\Http\Controllers\TataLetakController;
 use App\Http\Controllers\ArmadaController;
-
+use App\Http\Controllers\SupplierController;
 
 
 Route::middleware('guest')->group(function(){
@@ -25,27 +25,17 @@ Route::middleware('auth', 'role:admin,user')->group(function(){
     Route::get('/inventory', [DaftarBarangController::class, 'index'])->name('inventory.index');
     Route::get('/tata-letak', [TataLetakController::class, 'index'])->name('tata-letak.index');
     Route::get('/armada', [ArmadaController::class, 'index'])->name('armada.index');
+    Route::get('/supplier', [SupplierController::class, 'index'])->name('supplier.index');
 });
 
 Route::middleware('auth','role:admin')->group(function(){
     Route::post('/simpan', [DaftarBarangController::class, 'store'])->name('inventory.store');
     Route::put('/update/{id}', [DaftarBarangController::class, 'update'])->name('inventory.update');
     Route::delete('/delete/{id}', [DaftarBarangController::class, 'destroy'])->name('inventory.destroy');
-    Route::post('/tata-letak/simpan', [TataLetakController::class, 'store'])->name('tata-letak.store');
-    Route::put('/tata-letak/update', [TataLetakController::class, 'update'])->name('tata-letak.update');
-    Route::delete('/tata-letak/destroy', [TataLetakController::class, 'destroy'])->name('tata-letak.destroy');
-    Route::post('/armada/simpan', [ArmadaController::class, 'store'])->name('armada.store');
-    Route::put('/armada/update', [ArmadaController::class, 'update'])->name('armada.update');
-    Route::delete('/armada/destroy', [ArmadaController::class, 'destroy'])->name('armada.destroy');
-});
-
-Route::resource('tata-letak', TataLetakController::class)
+    Route::resource('supplier', SupplierController::class);
+    Route::resource('tata-letak', TataLetakController::class)
     ->except('show')
     ->parameters(['tata-letak' => 'tataLetak']);
-
-Route::resource('armada', ArmadaController::class)
+    Route::resource('armada', ArmadaController::class)
     ->middleware('log.armada');
-
-?>
-
-
+});
