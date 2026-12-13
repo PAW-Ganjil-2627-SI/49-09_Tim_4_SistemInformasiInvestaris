@@ -67,7 +67,7 @@
                 </div>
                 <div class="col">
                     <div class="card h-100">
-                        <a href="{{route('inventory.index')}}" class="h-50">
+                        <a href="{{route('armada.index')}}" class="h-50">
                             <img src="{{asset('img/armada.jpg')}}" class="card-img-top h-100" alt="...">
                         </a>
                         <div class="card-body">
@@ -76,7 +76,7 @@
                                 Pengelolaan kendaraan operasional gudang (Forklift, Troli, Pick-up), nomor seri, dan perawatan.
                             </p>
                             <div class = "ms-auto mt-auto">
-                                <a href="" type="button" class="btn-outline theme-warning btn-lg">Lihat Detail</a>
+                                <a href="{{route('armada.index')}}" type="button" class="btn-outline theme-warning btn-lg">Lihat Detail</a>
                             </div>
                         </div>
                     </div>
