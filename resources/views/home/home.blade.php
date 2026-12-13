@@ -12,7 +12,7 @@
         @include('navbar')
     </header>
         <main class="mx-auto d-flex flex-column gap-10" style="width: 35%">
-            <h1>Selamat datang, Admin!</h1>
+            <h1>Selamat datang, {{ \Illuminate\Support\Str::ucfirst(auth()->user()->name) }}!</h1>
             <div class="row row-cols-1 md:row-cols-2 g-4 w-80">
                 <div class="col w-40">
                     <div class="card h-100">

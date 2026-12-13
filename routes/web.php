@@ -32,10 +32,13 @@ Route::middleware('auth','role:admin')->group(function(){
     Route::post('/simpan', [DaftarBarangController::class, 'store'])->name('inventory.store');
     Route::put('/update/{id}', [DaftarBarangController::class, 'update'])->name('inventory.update');
     Route::delete('/delete/{id}', [DaftarBarangController::class, 'destroy'])->name('inventory.destroy');
-    Route::resource('supplier', SupplierController::class);
+    Route::resource('supplier', SupplierController::class)
+    ->only(['create', 'store', 'edit', 'update', 'destroy']);
     Route::resource('tata-letak', TataLetakController::class)
+    ->only(['create', 'store', 'edit', 'update', 'destroy'])
     ->except('show')
     ->parameters(['tata-letak' => 'tataLetak']);
     Route::resource('armada', ArmadaController::class)
+    ->only(['create', 'store', 'edit', 'update', 'destroy'])
     ->middleware('log.armada');
 });
