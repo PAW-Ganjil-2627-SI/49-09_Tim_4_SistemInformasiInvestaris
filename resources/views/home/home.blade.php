@@ -32,7 +32,7 @@
                 </div>
                 <div class="col">
                     <div class="card h-100">
-                        <a href="{{route('inventory.index')}}" class="h-50">
+                        <a href="" class="h-50">
                             <img src="{{asset('img/vendor.jpg')}}" class="card-img-top h-100" alt="...">
                         </a>
                         <div class="card-body d-flex flex-gap-5" >
@@ -51,7 +51,7 @@
                 </div>
                 <div class="col">
                     <div class="card h-100">
-                        <a href="{{route('inventory.index')}}" class="h-50">
+                        <a href="{{route('tata-letak.index')}}" class="h-50">
                             <img src="{{asset('img/rak.jpg')}}" class="card-img-top h-100" alt="...">
                         </a>
                         <div class="card-body">
@@ -60,7 +60,7 @@
                                 Pengelolaan master tata letak gudang, nomor lorong, rak penyimpanan, dan kapasitas fisik.
                             </p>
                             <div class = "ms-auto mt-auto">
-                                <a href="" type="button" class="btn-outline theme-warning btn-lg">Lihat Detail</a>
+                                <a href="{{route('tata-letak.index')}}" type="button" class="btn-outline theme-warning btn-lg">Lihat Detail</a>
                             </div>
                         </div>
                     </div>
