@@ -56,8 +56,6 @@ If you discover a security vulnerability within Laravel, please send an e-mail t
 ## License
 
 The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-<<<<<<< HEAD
-=======
 
 ## Login dan Autentikasi
 
@@ -88,4 +86,3 @@ php artisan serve
 Catatan: project awal tidak menyertakan migration untuk tabel `supplier`. Pastikan tabel tersebut sudah tersedia pada database `inventaris_gudang` agar fitur CRUD Supplier tetap berjalan.
 
 Tidak ada akun bawaan dengan password tetap. Untuk aplikasi produksi yang hanya boleh digunakan oleh pegawai tertentu, nonaktifkan route registrasi publik setelah akun awal dibuat atau batasi proses pembuatan akun melalui administrator.
->>>>>>> ari
