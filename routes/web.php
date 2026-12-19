@@ -43,6 +43,7 @@ Route::middleware('auth','role:admin')->group(function(){
     ->middleware('log.armada');
 });
 
-Route::get('/api/daftar_barang', function(){
-    return \App\Models\DaftarBarang::all();
+// Endpoint API untuk praktikum deployment
+Route::get('/api/armada', function () {
+    return \App\Models\Armada::all();
 });
