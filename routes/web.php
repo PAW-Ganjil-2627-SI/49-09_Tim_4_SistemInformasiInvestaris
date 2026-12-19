@@ -47,3 +47,7 @@ Route::middleware('auth','role:admin')->group(function(){
 Route::get('/api/armada', function () {
     return \App\Models\Armada::all();
 });
+
+Route::get('/api/daftar_barang', function () {
+    return \App\Models\DaftarBarang::all();
+});
