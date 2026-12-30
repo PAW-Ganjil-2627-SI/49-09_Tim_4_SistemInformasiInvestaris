@@ -21,7 +21,10 @@
             <div class="drawer-body">
                 <ul class="navbar-nav me-auto mb-2">
                     <li class="nav-item"><a class="nav-link active" aria-current="page" href="{{route('home.home')}}">Home</a></li>
-                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="{{route('inventory.index')}}">Data Inventory</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="{{route('inventory.index')}}">Katalog Barang</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="{{route('supplier.index')}}">Vendor / Supplier</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="{{route('tata-letak.index')}}">Zonasi & Rak Gudang</a></li>
+                    <li class="nav-item"><a class="nav-link active" aria-current="page" href="{{route('armada.index')}}">Armada Operasional</a></li>
 
                 </ul>
                 <form class="d-flex" role="search">
