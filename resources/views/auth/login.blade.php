@@ -17,6 +17,12 @@
             </div>
         @endif
 
+        @if (session('sukses'))
+            <div class="alert alert-success py-2">
+                {{ session('sukses') }}
+            </div>
+        @endif
+
         <form class="d-flex gap-2 flex-column" method="POST" action="{{ route('login.post') }}">
             @csrf
 

@@ -13,6 +13,7 @@ Route::middleware('guest')->group(function(){
     Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
     Route::post('/login', [AuthController::class, 'login'])->name('login.post');
     Route::get('/daftar', [DaftarController::class, 'showDaftar'])->name('daftar');
+    Route::post('/daftar', [DaftarController::class, 'daftar'])->name('daftar.post');
 });
 
 Route::post('/logout', [AuthController::class, 'logout'])
