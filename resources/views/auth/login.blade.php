@@ -8,7 +8,7 @@
 </head>
 <body class="bg-light d-flex align-items-center justify-content-center vh-100">
 
-    <div class="card shadow-sm p-4" style="width: 100%; max-width: 380px;">
+    <div class="card shadow-sm p-5 gap-6" style="width: 100%; max-width: 380px;">
         <h4 class="text-center mb-4">Login</h4>
 
         @if ($errors->any())
@@ -17,7 +17,7 @@
             </div>
         @endif
 
-        <form method="POST" action="{{ route('login.post') }}">
+        <form class="d-flex gap-2 flex-column" method="POST" action="{{ route('login.post') }}">
             @csrf
 
             <div class="mb-3">
@@ -32,6 +32,10 @@
 
             <button type="submit" class="btn btn-primary w-100">Login</button>
         </form>
+        <div class="mx-auto">
+            Belum Punya akun?
+            <a href="{{route('daftar')}}">Daftar</a>
+        </div>
     </div>
 
 </body>

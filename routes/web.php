@@ -3,6 +3,7 @@
 use Illuminate\Support\Facades\Route;
 use App\Http\Controllers\DaftarBarangController;
 use App\Http\Controllers\AuthController;
+use App\Http\Controllers\DaftarController;
 use App\Http\Controllers\TataLetakController;
 use App\Http\Controllers\ArmadaController;
 use App\Http\Controllers\SupplierController;
@@ -11,6 +12,7 @@ use App\Http\Controllers\SupplierController;
 Route::middleware('guest')->group(function(){
     Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
     Route::post('/login', [AuthController::class, 'login'])->name('login.post');
+    Route::get('/daftar', [DaftarController::class, 'showDaftar'])->name('daftar');
 });
 
 Route::post('/logout', [AuthController::class, 'logout'])
