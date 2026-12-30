@@ -7,6 +7,36 @@
 <a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
 </p>
 
+<h1> Anggota Kelompok </h1>
+<table>
+<thead>
+  <tr>
+    <th>Nama</th>
+    <th>Nim</th>
+  </tr>
+</thead>
+<tbody>
+  <tr>
+    <td>ARYA PUTRA ARIFIN</td>
+    <td>102022500382</td>
+  </tr>
+  <tr>
+    <td>ARI WIJAYANTO</td>
+    <td>102022530040</td>
+  </tr>
+  <tr>
+    <td>ATHALLA GIANDRA PUTRA</td>
+    <td>102022500047</td>
+  </tr>
+  <tr>
+    <td>KEVIN CHRISTOPER ARUAN</td>
+    <td>102022500268</td>
+  </tr>
+</tbody>
+</table>
+
+</body>
+</html>
 ## About Laravel
 
 Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
